@@ -218,3 +218,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Local Optuna databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
